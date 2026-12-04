@@ -32,7 +32,7 @@
 
 .name {
   margin: 0;
-  font-size: clamp(2.4rem, 7vw, 5rem);
+  font-size: clamp(2rem, 7vw, 4.5rem);
   font-weight: 800;
   line-height: 1.02;
   letter-spacing: -0.03em;
