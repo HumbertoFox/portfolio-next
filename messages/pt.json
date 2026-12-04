@@ -7,7 +7,8 @@
         "ButtonTitleTwo": "Habilidades",
         "ButtonTwo": "habilidades",
         "ButtonTitleThree": "Projetos",
-        "ButtonThree": "projetos"
+        "ButtonThree": "projetos",
+        "ThemeToggle": "Alternar tema"
     },
     "StartComponent": {
         "Paragraf": "Olá",
@@ -54,25 +55,17 @@
     },
     "ProjectComponent": {
         "Hfifth": "Meus projetos",
-        "ParagrafOne": "Projeto desenvolvido por Humberto Ribeiro",
-        "ParagrafSecond": "GitHub Repositório",
-        "ParagrafFour": "Página",
-        "DescriptionFirst": "Projeto desenvolvido com Framework Next.Js, Shadcn.ui, Tailwind, TypeScript e PostgreSql >> Vercel <<",
-        "TitleFirst": "Projeto App Next.js Starter Kit",
-        "DescriptionSecond": "Projeto desenvolvido com Framework Next.Js, Shadcn.ui, Tailwind, TypeScript e Neon >> Vercel <<",
-        "TitleSecond": "Projeto App Next.js Kits Starter",
-        "DescriptionThird": "Projeto desenvolvido com Framework Next.Js, Shadcn.ui, Tailwind e TypeScript >> Vercel <<",
-        "TitleThird": "Projeto App Next.js Dolbytec",
-        "DescriptionFourth": "Projeto desenvolvido com Framework Next.Js, Shadcn.ui, Api Paypal, Tailwind, TypeScript e PostgreSql >> Vercel <<",
-        "TitleFourth": "Projeto pessoal Lance Unico Criptomoeda",
-        "DescriptionFifth": "Projeto desenvolvido com HTML, CSS, JavaScript, API, React+Vite >> Vercel <<",
-        "TitleFifth": "Projeto de Teste Dev em Dobro PokéDex",
-        "DescriptionSixth": "Projeto desenvolvido com Framework Next.Js,Shadcn.ui Tailwind e TypeScript >> Vercel <<",
-        "TitleSixth": "Projeto App Next.js Aquarela Colégio e Curso",
-        "DescriptionSeventh": "Projeto desenvolvido com Framework Next.Js, Tailwind, TypeScript >> Vercel <<",
-        "TitleSeventh": "Projeto de teste Consumo de Api Filmes",
-        "DescriptionEighth": "Projeto desenvolvido com Framework Next.Js,Shadcn.ui Tailwind, TypeScript e PostgreSql >> Vercel <<",
-        "TitleEighth": "Projeto App Next.js Start Kits"
+        "Eyebrow": "PORTFOLIO.EXE",
+        "Subtitle": "Cada projeto é um módulo. Filtre pela stack e explore.",
+        "FilterAll": "Todos",
+        "FilterLabel": "Filtrar por tecnologia",
+        "Counter": "módulos",
+        "Code": "Código",
+        "Live": "Ao vivo",
+        "Online": "online",
+        "Wip": "em construção",
+        "Featured": "destaque",
+        "Empty": "Nenhum projeto com essa tecnologia ainda."
     },
     "FooterComponent": {
         "ParagrafOneFirst": "Há",

@@ -1,0 +1,74 @@
+.head {
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+}
+
+.head :global(.eyebrow) {
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.photo {
+  width: min(100%, 400px);
+  margin-inline: auto;
+}
+
+/* Painel "HUD" com cantos chanfrados */
+.panel {
+  --cut: 22px;
+  position: relative;
+  padding: 1px;
+  background: linear-gradient(135deg, var(--cyan), transparent 35%, transparent 65%, var(--violet));
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+}
+
+.panel::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: var(--surface-strong);
+  backdrop-filter: blur(14px);
+  clip-path: inherit;
+}
+
+.text,
+.cta {
+  position: relative;
+}
+
+.text {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(1.4rem, 3.5vw, 2.6rem) clamp(1.4rem, 3.5vw, 2.6rem) 0.4rem;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  color: var(--fg);
+}
+
+.text p {
+  margin: 0;
+}
+
+.text strong {
+  font-weight: 650;
+}
+
+.cta {
+  display: flex;
+  padding: 1rem clamp(1.4rem, 3.5vw, 2.6rem) clamp(1.4rem, 3.5vw, 2.4rem);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta {
+    justify-content: center;
+  }
+}
