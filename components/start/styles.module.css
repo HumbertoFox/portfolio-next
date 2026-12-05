@@ -92,17 +92,24 @@
 }
 
 .chipB {
-  right: -6%;
+  right: -9%;
   bottom: 26%;
-  color: var(--magenta);
+  color: var(--gold);
   animation-delay: -1.6s;
 }
 
 .chipC {
-  bottom: -2%;
+  bottom: -4%;
   left: 12%;
   color: var(--violet);
   animation-delay: -3.2s;
+}
+
+.chipD {
+  top: -2%;
+  right: 16%;
+  color: var(--blue);
+  animation-delay: -2.4s;
 }
 
 @keyframes float {

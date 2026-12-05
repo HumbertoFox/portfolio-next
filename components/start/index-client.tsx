@@ -73,11 +73,12 @@ export default function StartComponentClient({ fotoPerfil }: { fotoPerfil: strin
 
                 <div className={`${styles.visual} reveal`} ref={imgRef}>
                     <div className="frame">
-                        <Image src={fotoPerfil} alt={t('ImgAlt')} width={1024} height={1024} priority />
+                        <Image src={fotoPerfil} alt={t('ImgAlt')} width={1024} height={1024} />
                     </div>
-                    <span className={`${styles.chip} ${styles.chipA}`}>&lt;Next.js /&gt;</span>
+                    <span className={`${styles.chip} ${styles.chipA}`}>Next.js</span>
                     <span className={`${styles.chip} ${styles.chipB}`}>Laravel</span>
                     <span className={`${styles.chip} ${styles.chipC}`}>TypeScript</span>
+                    <span className={`${styles.chip} ${styles.chipD}`}>Php</span>
                 </div>
             </div>
         </section>
