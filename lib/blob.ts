@@ -6,7 +6,8 @@ const listBlobs = cache(async (prefix: string) => {
     try {
         const { blobs } = await list({ prefix });
         return blobs;
-    } catch {
+    } catch (error){
+        console.error(`[blob] falha ao listar "${prefix}":`, error);
         return [];
     }
 });

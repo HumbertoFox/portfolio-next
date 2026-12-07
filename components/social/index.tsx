@@ -12,7 +12,7 @@ const links = [
 
 export default function SocialComponent({ socialRef }: SocialComponentProps) {
     return (
-        <div className={`${styles.social} reveal`} ref={socialRef}>
+        <div className={socialRef ? `${styles.social} reveal` : styles.social} ref={socialRef}>
             {links.map(({ href, label, Icon }) => (
                 <Link key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
                     <Icon />
