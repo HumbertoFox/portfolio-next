@@ -33,7 +33,7 @@ export default function AboutComponentClient({ fotoPerfil }: { fotoPerfil: strin
                 <div className={styles.grid}>
                     <div className={`${styles.photo} reveal`} ref={imageAboutRef}>
                         <div className="frame">
-                            <Image src={fotoPerfil} alt={t('ImgAlt')} width={1024} height={1024} priority />
+                            <Image src={fotoPerfil} alt={t('ImgAlt')} width={1024} height={1024} />
                         </div>
                     </div>
 

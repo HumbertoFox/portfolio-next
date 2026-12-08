@@ -28,8 +28,8 @@ export default function HeaderComponentClient({ logoPerfil }: { logoPerfil: stri
     return (
         <header className={styles.header} data-scrolled={scrolled}>
             <div className={`container ${styles.bar}`}>
-                <Link className={styles.logo} href="/" aria-label="BetoFoxNet_Info">
-                    <Image src={logoPerfil} alt="Logo BetoFoxNet" width={96} height={96} priority />
+                <Link className={styles.logo} href="#start" aria-label="BetoFoxNet_Info">
+                    <Image src={logoPerfil} alt="Logo BetoFoxNet" width={96} height={96} />
                 </Link>
 
                 <nav className={styles.nav} aria-label="Principal">
