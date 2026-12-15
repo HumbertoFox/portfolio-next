@@ -4,7 +4,7 @@ import Image from 'next/image';
 import type { CSSProperties, PointerEvent } from 'react';
 import { FaArrowUpRightFromSquare, FaGithub } from 'react-icons/fa6';
 import { useLocale, useTranslations } from 'next-intl';
-import type { Project } from '@/types';
+import type { Project } from '@/app/types';
 import styles from './styles.module.css';
 
 interface ProjectCardProps {

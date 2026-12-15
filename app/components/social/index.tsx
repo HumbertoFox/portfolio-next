@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { FaGithub, FaInstagram, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa6';
-import type { SocialComponentProps } from '@/types';
+import type { SocialComponentProps } from '@/app/types';
 import styles from './styles.module.css';
 
 const links = [

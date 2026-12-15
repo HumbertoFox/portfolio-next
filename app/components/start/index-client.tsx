@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { useLocale, useTranslations } from 'next-intl';
-import SocialComponent from '@/components/social';
+import SocialComponent from '@/app/components/social';
 import styles from './styles.module.css';
 
 export default function StartComponentClient({ fotoPerfil }: { fotoPerfil: string }) {

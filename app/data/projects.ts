@@ -1,4 +1,4 @@
-import type { Project } from '@/types';
+import type { Project } from '@/app/types';
 
 /**
  * ➕ PARA ADICIONAR UM PROJETO: copie um bloco abaixo, cole no array e edite.

@@ -1,9 +1,9 @@
-import AboutComponent from '@/components/about';
-import FooterComponent from '@/components/footer';
-import HeaderComponent from '@/components/header';
-import ProjectComponent from '@/components/projects';
-import SkillsComponent from '@/components/skills';
-import StartComponent from '@/components/start';
+import AboutComponent from '@/app/components/about';
+import FooterComponent from '@/app/components/footer';
+import HeaderComponent from '@/app/components/header';
+import ProjectComponent from '@/app/components/projects';
+import SkillsComponent from '@/app/components/skills';
+import StartComponent from '@/app/components/start';
 
 export default function Home() {
     return (

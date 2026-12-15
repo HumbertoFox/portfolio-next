@@ -5,7 +5,7 @@ import './globals.css';
 
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages } from 'next-intl/server';
-import { ThemeProvider, themeInitScript } from '@/components/theme-provider';
+import { ThemeProvider, themeInitScript } from '@/app/components/theme-provider';
 
 export const metadata: Metadata = {
     title: 'Humberto Ribeiro | Desenvolvedor Full Stack',

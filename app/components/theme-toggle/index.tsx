@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { FaMoon, FaSun } from 'react-icons/fa6';
 import { useTranslations } from 'next-intl';
-import { useTheme } from '@/components/theme-provider';
+import { useTheme } from '@/app/components/theme-provider';
 import styles from './styles.module.css';
 
 const noopSubscribe = () => () => { };

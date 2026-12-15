@@ -8,8 +8,8 @@ import {
 } from 'devicons-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { useReveal } from '@/hooks/use-reveal';
-import type { Skill } from '@/types';
+import { useReveal } from '@/app/hooks/use-reveal';
+import type { Skill } from '@/app/types';
 import styles from './styles.module.css';
 
 const clean = (text: string) => text.replace(/\*\*/g, '');

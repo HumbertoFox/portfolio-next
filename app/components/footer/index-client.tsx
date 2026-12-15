@@ -3,8 +3,8 @@
 import Image from 'next/image';
 import { useRef } from 'react';
 import { useTranslations } from 'next-intl';
-import SocialComponent from '@/components/social';
-import { useReveal } from '@/hooks/use-reveal';
+import SocialComponent from '@/app/components/social';
+import { useReveal } from '@/app/hooks/use-reveal';
 import styles from './styles.module.css';
 
 const years = new Date().getFullYear() - 2002;

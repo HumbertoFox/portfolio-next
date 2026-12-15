@@ -4,8 +4,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import LanguageToggleComponent from '@/components/languages';
-import ThemeToggleComponent from '@/components/theme-toggle';
+import LanguageToggleComponent from '@/app/components/languages';
+import ThemeToggleComponent from '@/app/components/theme-toggle';
 import styles from './styles.module.css';
 
 export default function HeaderComponentClient({ logoPerfil }: { logoPerfil: string }) {

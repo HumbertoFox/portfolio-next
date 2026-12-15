@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { projects } from '@/data/projects';
-import { useReveal } from '@/hooks/use-reveal';
-import ProjectCard from '@/components/projects/project-card';
+import { projects } from '@/app/data/projects';
+import { useReveal } from '@/app/hooks/use-reveal';
+import ProjectCard from '@/app/components/projects/project-card';
 import styles from './styles.module.css';
 
 export default function ProjectComponent() {

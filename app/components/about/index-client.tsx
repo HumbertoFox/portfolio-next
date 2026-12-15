@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useRef } from 'react';
 import { useTranslations } from 'next-intl';
-import { useReveal } from '@/hooks/use-reveal';
+import { useReveal } from '@/app/hooks/use-reveal';
 import styles from './styles.module.css';
 
 export default function AboutComponentClient({ fotoPerfil }: { fotoPerfil: string }) {
